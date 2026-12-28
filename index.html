@@ -1,177 +1,466 @@
 <!doctype html>
+<!-- Made by brand/marketing/make-privacy-page.mjs in the G na? app. Icons: Phosphor (MIT). -->
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>G na? Privacy Policy | Daizo Studio</title>
     <style>
+      @font-face {
+        font-family: BricolageGrotesque;
+        src: url(fonts/BricolageGrotesque_700Bold.ttf);
+        font-display: swap;
+      }
+      @font-face {
+        font-family: Inter;
+        src: url(fonts/Inter_400Regular.ttf);
+        font-display: swap;
+      }
+      * {
+        box-sizing: border-box;
+      }
       body {
         margin: 0;
         background: #f7f5ee;
         color: #161412;
         font:
-          17px/1.6 system-ui,
+          17px/1.6 Inter,
+          system-ui,
           sans-serif;
       }
-      main {
-        max-width: 40rem;
+      .wrap {
+        max-width: 46rem;
         margin: 0 auto;
-        padding: 32px 20px 64px;
+        padding-inline: 20px;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding-block: 24px;
+      }
+      .logo {
+        height: 48px;
+        width: auto;
+        min-width: 0;
+      }
+      nav {
+        display: flex;
+        flex: none;
+        background: #efece3;
+        border-radius: 999px;
+        padding: 4px;
+      }
+      nav a {
+        min-height: 48px;
+        padding: 0 16px;
+        display: flex;
+        align-items: center;
+        border-radius: 999px;
+        font-size: 15px;
+        color: #6b675e;
+        text-decoration: none;
+      }
+      /* One language at a time, with no script: #fil in the link shows Filipino. Old browsers show both. */
+      section {
+        scroll-margin-top: 200px;
+      }
+      body:has(#fil:target) [lang='en']:not(a),
+      body:not(:has(#fil:target)) [lang='fil']:not(a) {
+        display: none;
+      }
+      body:not(:has(#fil:target)) nav a[href='#en'],
+      body:has(#fil:target) nav a[href='#fil'] {
+        background: #ffffff;
+        color: #161412;
+      }
+      h1,
+      h2 {
+        font-family: BricolageGrotesque, Inter, system-ui, sans-serif;
+        font-weight: 700;
+        letter-spacing: -0.02em;
       }
       h1 {
-        font-size: 1.9rem;
-        line-height: 1.2;
-        margin: 0 0 4px;
+        font-size: 2.25rem;
+        line-height: 1.1;
+        margin: 16px 0 8px;
       }
       h2 {
-        font-size: 1.15rem;
-        margin: 28px 0 4px;
+        font-size: 1.25rem;
+        line-height: 1.3;
+        margin: 0 0 8px;
+        display: flex;
+        gap: 10px;
+        align-items: center;
+      }
+      h2 svg {
+        width: 24px;
+        height: 24px;
+        flex: none;
+        fill: #0f6b4c;
       }
       p {
         margin: 0;
         overflow-wrap: anywhere;
       }
       .muted {
-        color: #6b665d;
+        color: #6b675e;
+        font-size: 15px;
       }
-      nav {
-        margin-bottom: 32px;
+      article {
+        background: #ffffff;
+        border: 1px solid #e2ded2;
+        border-radius: 20px;
+        padding: 20px;
+        margin-top: 12px;
+      }
+      .muted + article {
+        background: #e3eee8;
+        border-color: #e3eee8;
+        margin-top: 24px;
       }
       a {
         color: #0f6b4c;
       }
-      section + section {
-        margin-top: 56px;
-        padding-top: 40px;
-        border-top: 1px solid #dcd8cb;
+      a:focus-visible {
+        outline: 3px solid #0f6b4c;
+        outline-offset: 2px;
+      }
+      footer {
+        padding-block: 48px 56px;
+      }
+      .daizo {
+        display: block;
+        height: 30px;
+        margin-top: 12px;
+        fill: #6b675e;
+      }
+      @media (min-width: 700px) {
+        header {
+          padding-top: 32px;
+        }
+        .logo {
+          height: 60px;
+        }
+        h1 {
+          font-size: 3rem;
+        }
+        article {
+          padding: 24px 28px;
+        }
       }
     </style>
   </head>
   <body>
-    <main>
-      <nav><a href="#en">English</a> · <a href="#fil">Filipino</a></nav>
+    <header class="wrap">
+      <svg
+        class="logo"
+        role="img"
+        aria-label="G na?"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="-10 -690.24 2400 730.24">
+        <g fill="#0F6B4C">
+          <g transform="translate(329.52 -317.22) scale(3.3) rotate(-4 3.5 6.03)">
+            <path
+              d="M24.36 94.35A95 95 0 1 1 63.34 -61.99A15.59 15.59 0 0 1 42.25 -39.04A49 49 0 1 0 22.14 41.6A26.4 26.4 0 0 1 24.36 94.35Z"
+              fill-rule="evenodd" />
+            <path
+              d="M20.85 10.93L82.32 18.83A21 21 0 1 0 79.71 -22.32L19.73 -6.71A9 9 0 0 0 20.85 10.93Z"
+              fill-rule="evenodd" />
+            <path
+              d="M65.72 3.44L78.22 50.09A8.06 8.06 0 0 0 93.78 50.09L106.28 3.44A21 21 0 1 0 65.72 3.44Z"
+              fill-rule="evenodd" />
+          </g>
+          <path
+            d="M1362.0976842105265 -313V-221H1192.0976842105265V-308Q1192.0976842105265 -339 1173.5976842105265 -353.5Q1155.0976842105265 -368 1125.0976842105265 -368Q1105.0976842105265 -368 1087.5976842105265 -363.0Q1070.0976842105265 -358 1054.0976842105265 -350V-221H884.0976842105265V-373Q884.0976842105265 -400 895.5976842105265 -417.0Q907.0976842105265 -434 927.0976842105265 -448Q961.0976842105265 -472 1013.0976842105265 -486.5Q1065.0976842105265 -501 1127.0976842105265 -501Q1240.0976842105265 -501 1301.0976842105265 -451.5Q1362.0976842105265 -402 1362.0976842105265 -313ZM884.0976842105265 -264H1054.0976842105265V-1Q1043.0976842105265 2 1022.5976842105265 5.0Q1002.0976842105265 8 978.0976842105265 8Q929.0976842105265 8 906.5976842105265 -9.0Q884.0976842105265 -26 884.0976842105265 -72ZM1192.0976842105265 -264H1362.0976842105265V-1Q1351.0976842105265 2 1330.5976842105265 5.0Q1310.0976842105265 8 1286.0976842105265 8Q1237.0976842105265 8 1214.5976842105265 -9.0Q1192.0976842105265 -26 1192.0976842105265 -72Z"
+            fill-rule="evenodd" />
+          <path
+            d="M1667.0976842105265 -108Q1684.0976842105265 -108 1704.5976842105265 -111.5Q1725.0976842105265 -115 1735.0976842105265 -121V-201L1663.0976842105265 -195Q1635.0976842105265 -193 1617.0976842105265 -183.0Q1599.0976842105265 -173 1599.0976842105265 -153Q1599.0976842105265 -133 1614.5976842105265 -120.5Q1630.0976842105265 -108 1667.0976842105265 -108ZM1659.0976842105265 -501Q1768.0976842105265 -501 1833.5976842105265 -456.5Q1899.0976842105265 -412 1899.0976842105265 -318V-94Q1899.0976842105265 -68 1884.5976842105265 -51.5Q1870.0976842105265 -35 1850.0976842105265 -23Q1818.0976842105265 -4 1772.0976842105265 6.0Q1726.0976842105265 16 1667.0976842105265 16Q1562.0976842105265 16 1498.5976842105265 -24.5Q1435.0976842105265 -65 1435.0976842105265 -147Q1435.0976842105265 -216 1476.5976842105265 -253.0Q1518.0976842105265 -290 1603.0976842105265 -299L1734.0976842105265 -313V-320Q1734.0976842105265 -349 1708.5976842105265 -361.5Q1683.0976842105265 -374 1635.0976842105265 -374Q1598.0976842105265 -374 1561.5976842105265 -366.0Q1525.0976842105265 -358 1496.0976842105265 -346Q1483.0976842105265 -355 1474.0976842105265 -373.5Q1465.0976842105265 -392 1465.0976842105265 -412Q1465.0976842105265 -460 1516.0976842105265 -480Q1545.0976842105265 -491 1584.5976842105265 -496.0Q1624.0976842105265 -501 1659.0976842105265 -501Z"
+            fill-rule="evenodd" />
+          <g transform="translate(1905 -537) scale(4.35) rotate(-10 86 -1)">
+            <path
+              d="M20.85 10.93L82.32 18.83A21 21 0 1 0 79.71 -22.32L19.73 -6.71A9 9 0 0 0 20.85 10.93Z"
+              fill-rule="evenodd" />
+          </g>
+          <g transform="translate(1905 -537) scale(4.35) rotate(24 86 -1)">
+            <path
+              d="M65.72 3.44L78.22 50.09A8.06 8.06 0 0 0 93.78 50.09L106.28 3.44A21 21 0 1 0 65.72 3.44Z"
+              fill-rule="evenodd" />
+          </g>
+        </g>
+        <g transform="translate(2178 4) scale(1.72)">
+          <path
+            d="M-40 -88L-34 -112L-18 -98ZM40 -88L34 -112L18 -98Z"
+            fill="#F2C14E"
+            stroke="#F2C14E"
+            stroke-width="6"
+            stroke-linejoin="round" />
+          <circle cy="-52" r="52" fill="#F2C14E" />
+          <path
+            d="M44 -20C30 -2-24 -2-40 -16"
+            fill="none"
+            stroke="#C99A2E"
+            stroke-width="11"
+            stroke-linecap="round" />
+          <path
+            d="M-24 -56Q-17 -50-10 -56M10 -56Q17 -50 24 -56"
+            fill="none"
+            stroke="#3A2A05"
+            stroke-width="4.5"
+            stroke-linecap="round" />
+        </g>
+      </svg>
+
+      <nav aria-label="Language">
+        <a href="#en" lang="en">English</a><a href="#fil" lang="fil">Filipino</a>
+      </nav>
+    </header>
+    <main class="wrap">
       <section lang="en" id="en">
-        <h1>G na? Privacy Policy</h1>
+        <h1>Privacy Policy</h1>
         <p class="muted">Last updated December 28, 2026</p>
-        <h2>The short version</h2>
-        <p>
-          Your gimiks stay on your phone. There are no accounts and no ads, and we never see your
-          data unless you send it to us. One part of the app, Google’s QR scanner, can send Google
-          small technical reports. They’re explained below.
-        </p>
-        <h2>What is on your phone</h2>
-        <p>
-          Your gimiks, the names and contact numbers of your barkada, expenses, payments, the pondo,
-          receipt photos and Dala lists. Only people who use your phone can see them, unless you
-          share them. Contact numbers are never shown on the recap image.
-        </p>
-        <h2>Your contacts</h2>
-        <p>
-          G na only opens your contacts when you tap "Pick from contacts", and only reads the one
-          person you choose: their name and number. It never reads, uploads or changes the rest of
-          your contacts.
-        </p>
-        <h2>Camera and photos</h2>
-        <p>
-          The camera opens only on the Scan QR screen, to read a friend's gimik QR, and when you
-          take a photo of a receipt; nothing is uploaded. Your photos open only when you choose your
-          GCash or Maya QR picture or a receipt photo, and only the pictures you choose are kept,
-          inside the app. Receipt photos aren't in backups or gimik QRs. A gimik QR you show carries
-          the gimik's names and amounts, never phone numbers or your payment QR.
-        </p>
-        <h2>Google’s QR scanner</h2>
-        <p>
-          G na reads QR codes with a scanner made by Google, called ML Kit. It reads them on your
-          phone. It can send Google technical details over a secure connection: your phone’s model
-          and Android version, the app’s version, an ID for this installation, how fast the scanner
-          worked and what went wrong. Google uses them to check and improve the scanner, and says it
-          doesn’t pass them to anyone else. They don’t include your gimiks, names, amounts, photos
-          or what the QR says.
-        </p>
-        <h2>When something leaves your phone</h2>
-        <p>
-          Apart from those technical reports, only when you choose to: sharing a recap image or a
-          backup file through your phone’s share sheet, or emailing us from "Got a suggestion?" or
-          "Report a bug" in Settings. Where it goes is up to you. A bug report starts with the app’s
-          version, your phone’s model, its Android version and the language you picked, so we can
-          find the problem. You see it all in your own email app, and you can delete any of it
-          before you send.
-        </p>
-        <h2>Keeping and deleting</h2>
-        <p>
-          Your data stays on your phone until you delete it. Uninstalling the app deletes
-          everything. Export a backup first if you want it back later. We have no copy of what’s in
-          the app. If you email us, we keep that email so we can help; ask us and we’ll delete it.
-        </p>
-        <h2>Who makes G na</h2>
-        <p>
-          G na? is made by Daizo Studio, in the Philippines. Questions about your privacy? Email
-          mayohafiz469@gmail.com.
-        </p>
+        <article>
+          <h2>
+            <svg viewBox="0 0 256 256" aria-hidden="true">
+              <path
+                d="M208 40H48a16 16 0 0 0-16 16v56c0 52.72 25.52 84.67 46.93 102.19 23.06 18.86 46 25.26 47 25.53a8 8 0 0 0 4.2 0c1-.27 23.91-6.67 47-25.53C198.48 196.67 224 164.72 224 112V56a16 16 0 0 0-16-16m0 72c0 37.07-13.66 67.16-40.6 89.42a129.3 129.3 0 0 1-39.4 22.2 128.3 128.3 0 0 1-38.92-21.81C61.82 179.51 48 149.3 48 112V56h160ZM82.34 141.66a8 8 0 0 1 11.32-11.32L112 148.69l50.34-50.35a8 8 0 0 1 11.32 11.32l-56 56a8 8 0 0 1-11.32 0Z" /></svg
+            >The short version
+          </h2>
+          <p>
+            Your gimiks stay on your phone. There are no accounts and no ads, and we never see your
+            data unless you send it to us. One part of the app, Google’s QR scanner, can send Google
+            small technical reports. They’re explained below.
+          </p>
+        </article>
+        <article>
+          <h2>
+            <svg viewBox="0 0 256 256" aria-hidden="true">
+              <path
+                d="M176 16H80a24 24 0 0 0-24 24v176a24 24 0 0 0 24 24h96a24 24 0 0 0 24-24V40a24 24 0 0 0-24-24M72 64h112v128H72Zm8-32h96a8 8 0 0 1 8 8v8H72v-8a8 8 0 0 1 8-8m96 192H80a8 8 0 0 1-8-8v-8h112v8a8 8 0 0 1-8 8" /></svg
+            >What is on your phone
+          </h2>
+          <p>
+            Your gimiks, the names and contact numbers of your barkada, expenses, payments, the
+            pondo, receipt photos and Dala lists. Only people who use your phone can see them,
+            unless you share them. Contact numbers are never shown on the recap image.
+          </p>
+        </article>
+        <article>
+          <h2>
+            <svg viewBox="0 0 256 256" aria-hidden="true">
+              <path
+                d="M83.19 174.4a8 8 0 0 0 11.21-1.6 52 52 0 0 1 83.2 0 8 8 0 1 0 12.8-9.6 67.9 67.9 0 0 0-27.4-21.69 40 40 0 1 0-53.94 0A67.9 67.9 0 0 0 81.6 163.2a8 8 0 0 0 1.59 11.2M112 112a24 24 0 1 1 24 24 24 24 0 0 1-24-24m96-88H64a16 16 0 0 0-16 16v24H32a8 8 0 0 0 0 16h16v40H32a8 8 0 0 0 0 16h16v40H32a8 8 0 0 0 0 16h16v24a16 16 0 0 0 16 16h144a16 16 0 0 0 16-16V40a16 16 0 0 0-16-16m0 192H64V40h144Z" /></svg
+            >Your contacts
+          </h2>
+          <p>
+            G na only opens your contacts when you tap "Pick from contacts", and only reads the one
+            person you choose: their name and number. It never reads, uploads or changes the rest of
+            your contacts.
+          </p>
+        </article>
+        <article>
+          <h2>
+            <svg viewBox="0 0 256 256" aria-hidden="true">
+              <path
+                d="M208 56h-27.72l-13.63-20.44A8 8 0 0 0 160 32H96a8 8 0 0 0-6.65 3.56L75.71 56H48a24 24 0 0 0-24 24v112a24 24 0 0 0 24 24h160a24 24 0 0 0 24-24V80a24 24 0 0 0-24-24m8 136a8 8 0 0 1-8 8H48a8 8 0 0 1-8-8V80a8 8 0 0 1 8-8h32a8 8 0 0 0 6.66-3.56L100.28 48h55.43l13.63 20.44A8 8 0 0 0 176 72h32a8 8 0 0 1 8 8ZM128 88a44 44 0 1 0 44 44 44.05 44.05 0 0 0-44-44m0 72a28 28 0 1 1 28-28 28 28 0 0 1-28 28" /></svg
+            >Camera and photos
+          </h2>
+          <p>
+            The camera opens only on the Scan QR screen, to read a friend's gimik QR, and when you
+            take a photo of a receipt; nothing is uploaded. Your photos open only when you choose
+            your GCash or Maya QR picture or a receipt photo, and only the pictures you choose are
+            kept, inside the app. Receipt photos aren't in backups or gimik QRs. A gimik QR you show
+            carries the gimik's names and amounts, never phone numbers or your payment QR.
+          </p>
+        </article>
+        <article>
+          <h2>
+            <svg viewBox="0 0 256 256" aria-hidden="true">
+              <path
+                d="M104 40H56a16 16 0 0 0-16 16v48a16 16 0 0 0 16 16h48a16 16 0 0 0 16-16V56a16 16 0 0 0-16-16m0 64H56V56h48zm0 32H56a16 16 0 0 0-16 16v48a16 16 0 0 0 16 16h48a16 16 0 0 0 16-16v-48a16 16 0 0 0-16-16m0 64H56v-48h48zm96-160h-48a16 16 0 0 0-16 16v48a16 16 0 0 0 16 16h48a16 16 0 0 0 16-16V56a16 16 0 0 0-16-16m0 64h-48V56h48zm-64 72v-32a8 8 0 0 1 16 0v32a8 8 0 0 1-16 0m80-16a8 8 0 0 1-8 8h-24v40a8 8 0 0 1-8 8h-32a8 8 0 0 1 0-16h24v-56a8 8 0 0 1 16 0v8h24a8 8 0 0 1 8 8m0 32v16a8 8 0 0 1-16 0v-16a8 8 0 0 1 16 0" /></svg
+            >Google’s QR scanner
+          </h2>
+          <p>
+            G na reads QR codes with a scanner made by Google, called ML Kit. It reads them on your
+            phone. It can send Google technical details over a secure connection: your phone’s model
+            and Android version, the app’s version, an ID for this installation, how fast the
+            scanner worked and what went wrong. Google uses them to check and improve the scanner,
+            and says it doesn’t pass them to anyone else. They don’t include your gimiks, names,
+            amounts, photos or what the QR says.
+          </p>
+        </article>
+        <article>
+          <h2>
+            <svg viewBox="0 0 256 256" aria-hidden="true">
+              <path
+                d="M227.32 28.68a16 16 0 0 0-15.66-4.08h-.15L19.57 82.84a16 16 0 0 0-2.49 29.8L102 154l41.3 84.87a15.86 15.86 0 0 0 14.44 9.13q.69 0 1.38-.06a15.88 15.88 0 0 0 14-11.51l58.2-191.94v-.15a16 16 0 0 0-4-15.66m-69.49 203.17-.05.14v-.07l-40.06-82.3 48-48a8 8 0 0 0-11.31-11.31l-48 48-82.33-40.06h-.07.14L216 40Z" /></svg
+            >When something leaves your phone
+          </h2>
+          <p>
+            Apart from those technical reports, only when you choose to: sharing a recap image or a
+            backup file through your phone’s share sheet, or emailing us from "Got a suggestion?" or
+            "Report a bug" in Settings. Where it goes is up to you. A bug report starts with the
+            app’s version, your phone’s model, its Android version and the language you picked, so
+            we can find the problem. You see it all in your own email app, and you can delete any of
+            it before you send.
+          </p>
+        </article>
+        <article>
+          <h2>
+            <svg viewBox="0 0 256 256" aria-hidden="true">
+              <path
+                d="M216 48h-40v-8a24 24 0 0 0-24-24h-48a24 24 0 0 0-24 24v8H40a8 8 0 0 0 0 16h8v144a16 16 0 0 0 16 16h128a16 16 0 0 0 16-16V64h8a8 8 0 0 0 0-16M96 40a8 8 0 0 1 8-8h48a8 8 0 0 1 8 8v8H96Zm96 168H64V64h128Zm-80-104v64a8 8 0 0 1-16 0v-64a8 8 0 0 1 16 0m48 0v64a8 8 0 0 1-16 0v-64a8 8 0 0 1 16 0" /></svg
+            >Keeping and deleting
+          </h2>
+          <p>
+            Your data stays on your phone until you delete it. Uninstalling the app deletes
+            everything. Export a backup first if you want it back later. We have no copy of what’s
+            in the app. If you email us, we keep that email so we can help; ask us and we’ll delete
+            it.
+          </p>
+        </article>
+        <article>
+          <h2>
+            <svg viewBox="0 0 256 256" aria-hidden="true">
+              <path
+                d="M224 48H32a8 8 0 0 0-8 8v136a16 16 0 0 0 16 16h176a16 16 0 0 0 16-16V56a8 8 0 0 0-8-8m-20.57 16L128 133.15 52.57 64ZM216 192H40V74.19l82.59 75.71a8 8 0 0 0 10.82 0L216 74.19z" /></svg
+            >Who makes G na
+          </h2>
+          <p>
+            G na? is made by Daizo Studio, in the Philippines. Questions about your privacy? Email
+            <a href="mailto:mayohafiz469@gmail.com">mayohafiz469@gmail.com</a>.
+          </p>
+        </article>
       </section>
       <section lang="fil" id="fil">
-        <h1>Privacy Policy ng G na?</h1>
+        <h1>Privacy Policy</h1>
         <p class="muted">Huling binago noong Disyembre 28, 2026</p>
-        <h2>Sa madaling salita</h2>
-        <p>
-          Nasa phone mo lang ang mga gimik mo. Walang account at walang ads, at hindi namin nakikita
-          ang data mo maliban kung ipadala mo sa amin. May isang bahagi ng app, ang QR scanner ng
-          Google, na puwedeng magpadala sa Google ng maliliit na teknikal na ulat. Nakapaliwanag ito
-          sa ibaba.
-        </p>
-        <h2>Ano ang nasa phone mo</h2>
-        <p>
-          Ang mga gimik mo, mga pangalan at numero ng barkada mo, mga gastos, bayad, ang pondo, mga
-          litrato ng resibo at dala list. Ang gumagamit lang ng phone mo ang makakakita nito,
-          maliban kung i-share mo. Hindi kailanman lumalabas ang mga numero sa recap image.
-        </p>
-        <h2>Ang contacts mo</h2>
-        <p>
-          Binubuksan lang ng G na ang contacts mo kapag pinindot mo ang "Pumili sa contacts", at ang
-          isang taong pinili mo lang ang binabasa: pangalan at numero niya. Hindi nito binabasa,
-          ina-upload o binabago ang iba mong contacts.
-        </p>
-        <h2>Camera at mga litrato</h2>
-        <p>
-          Bumubukas lang ang camera sa screen na I-scan ang QR, para basahin ang QR ng gimik ng
-          kaibigan, at kapag kinunan mo ng litrato ang isang resibo; walang ina-upload. Bumubukas
-          lang ang mga litrato mo kapag pinili mo ang GCash o Maya QR mo o ang litrato ng resibo, at
-          ang mga pinili mo lang ang itinatabi sa loob ng app. Hindi kasama ang mga resibo sa backup
-          o sa QR ng gimik. Ang QR ng gimik na ipinapakita mo ay may mga pangalan at halaga lang,
-          hindi kailanman mga numero ng telepono o ang payment QR mo.
-        </p>
-        <h2>Ang QR scanner ng Google</h2>
-        <p>
-          Binabasa ng G na ang mga QR gamit ang scanner na gawa ng Google, ang ML Kit. Sa phone mo
-          mismo ito nagbabasa. Puwede itong magpadala sa Google ng mga teknikal na detalye sa ligtas
-          na koneksyon: ang model at Android version ng phone mo, ang version ng app, isang ID para
-          sa installation na ito, gaano kabilis gumana ang scanner at kung ano ang nagkamali.
-          Ginagamit ito ng Google para suriin at pagandahin ang scanner, at sinasabi nitong hindi
-          nito ipinapasa sa iba. Hindi kasama rito ang mga gimik mo, mga pangalan, halaga, litrato o
-          ang laman ng QR.
-        </p>
-        <h2>Kailan may lumalabas sa phone mo</h2>
-        <p>
-          Bukod sa mga teknikal na ulat na iyon, kapag pinili mo lang: kapag nag-share ka ng recap o
-          backup gamit ang share ng phone mo, o kapag nag-email ka sa amin mula sa "May mungkahi
-          ka?" o "Mag-ulat ng bug" sa Mga setting. Ikaw ang bahala kung saan ito pupunta.
-          Nagsisimula ang ulat ng bug sa version ng app, model ng phone mo, Android version nito at
-          ang wikang pinili mo, para mahanap namin ang problema. Makikita mo ang lahat sa sarili
-          mong email app, at puwede mong burahin ang alinman dito bago ipadala.
-        </p>
-        <h2>Pagtago at pagbura</h2>
-        <p>
-          Nasa phone mo ang data mo hanggang burahin mo ito. Mabubura ang lahat kapag in-uninstall
-          ang app. Mag-export muna ng backup kung gusto mo itong maibalik. Wala kaming kopya ng
-          laman ng app. Kung mag-email ka sa amin, itatago namin ang email para makatulong; sabihan
-          mo kami at buburahin namin ito.
-        </p>
-        <h2>Sino ang gumawa ng G na</h2>
-        <p>
-          Gawa ng Daizo Studio ang G na?, sa Pilipinas. May tanong tungkol sa privacy mo? Mag-email
-          sa mayohafiz469@gmail.com.
-        </p>
+        <article>
+          <h2>
+            <svg viewBox="0 0 256 256" aria-hidden="true">
+              <path
+                d="M208 40H48a16 16 0 0 0-16 16v56c0 52.72 25.52 84.67 46.93 102.19 23.06 18.86 46 25.26 47 25.53a8 8 0 0 0 4.2 0c1-.27 23.91-6.67 47-25.53C198.48 196.67 224 164.72 224 112V56a16 16 0 0 0-16-16m0 72c0 37.07-13.66 67.16-40.6 89.42a129.3 129.3 0 0 1-39.4 22.2 128.3 128.3 0 0 1-38.92-21.81C61.82 179.51 48 149.3 48 112V56h160ZM82.34 141.66a8 8 0 0 1 11.32-11.32L112 148.69l50.34-50.35a8 8 0 0 1 11.32 11.32l-56 56a8 8 0 0 1-11.32 0Z" /></svg
+            >Sa madaling salita
+          </h2>
+          <p>
+            Nasa phone mo lang ang mga gimik mo. Walang account at walang ads, at hindi namin
+            nakikita ang data mo maliban kung ipadala mo sa amin. May isang bahagi ng app, ang QR
+            scanner ng Google, na puwedeng magpadala sa Google ng maliliit na teknikal na ulat.
+            Nakapaliwanag ito sa ibaba.
+          </p>
+        </article>
+        <article>
+          <h2>
+            <svg viewBox="0 0 256 256" aria-hidden="true">
+              <path
+                d="M176 16H80a24 24 0 0 0-24 24v176a24 24 0 0 0 24 24h96a24 24 0 0 0 24-24V40a24 24 0 0 0-24-24M72 64h112v128H72Zm8-32h96a8 8 0 0 1 8 8v8H72v-8a8 8 0 0 1 8-8m96 192H80a8 8 0 0 1-8-8v-8h112v8a8 8 0 0 1-8 8" /></svg
+            >Ano ang nasa phone mo
+          </h2>
+          <p>
+            Ang mga gimik mo, mga pangalan at numero ng barkada mo, mga gastos, bayad, ang pondo,
+            mga litrato ng resibo at dala list. Ang gumagamit lang ng phone mo ang makakakita nito,
+            maliban kung i-share mo. Hindi kailanman lumalabas ang mga numero sa recap image.
+          </p>
+        </article>
+        <article>
+          <h2>
+            <svg viewBox="0 0 256 256" aria-hidden="true">
+              <path
+                d="M83.19 174.4a8 8 0 0 0 11.21-1.6 52 52 0 0 1 83.2 0 8 8 0 1 0 12.8-9.6 67.9 67.9 0 0 0-27.4-21.69 40 40 0 1 0-53.94 0A67.9 67.9 0 0 0 81.6 163.2a8 8 0 0 0 1.59 11.2M112 112a24 24 0 1 1 24 24 24 24 0 0 1-24-24m96-88H64a16 16 0 0 0-16 16v24H32a8 8 0 0 0 0 16h16v40H32a8 8 0 0 0 0 16h16v40H32a8 8 0 0 0 0 16h16v24a16 16 0 0 0 16 16h144a16 16 0 0 0 16-16V40a16 16 0 0 0-16-16m0 192H64V40h144Z" /></svg
+            >Ang contacts mo
+          </h2>
+          <p>
+            Binubuksan lang ng G na ang contacts mo kapag pinindot mo ang "Pumili sa contacts", at
+            ang isang taong pinili mo lang ang binabasa: pangalan at numero niya. Hindi nito
+            binabasa, ina-upload o binabago ang iba mong contacts.
+          </p>
+        </article>
+        <article>
+          <h2>
+            <svg viewBox="0 0 256 256" aria-hidden="true">
+              <path
+                d="M208 56h-27.72l-13.63-20.44A8 8 0 0 0 160 32H96a8 8 0 0 0-6.65 3.56L75.71 56H48a24 24 0 0 0-24 24v112a24 24 0 0 0 24 24h160a24 24 0 0 0 24-24V80a24 24 0 0 0-24-24m8 136a8 8 0 0 1-8 8H48a8 8 0 0 1-8-8V80a8 8 0 0 1 8-8h32a8 8 0 0 0 6.66-3.56L100.28 48h55.43l13.63 20.44A8 8 0 0 0 176 72h32a8 8 0 0 1 8 8ZM128 88a44 44 0 1 0 44 44 44.05 44.05 0 0 0-44-44m0 72a28 28 0 1 1 28-28 28 28 0 0 1-28 28" /></svg
+            >Camera at mga litrato
+          </h2>
+          <p>
+            Bumubukas lang ang camera sa screen na I-scan ang QR, para basahin ang QR ng gimik ng
+            kaibigan, at kapag kinunan mo ng litrato ang isang resibo; walang ina-upload. Bumubukas
+            lang ang mga litrato mo kapag pinili mo ang GCash o Maya QR mo o ang litrato ng resibo,
+            at ang mga pinili mo lang ang itinatabi sa loob ng app. Hindi kasama ang mga resibo sa
+            backup o sa QR ng gimik. Ang QR ng gimik na ipinapakita mo ay may mga pangalan at halaga
+            lang, hindi kailanman mga numero ng telepono o ang payment QR mo.
+          </p>
+        </article>
+        <article>
+          <h2>
+            <svg viewBox="0 0 256 256" aria-hidden="true">
+              <path
+                d="M104 40H56a16 16 0 0 0-16 16v48a16 16 0 0 0 16 16h48a16 16 0 0 0 16-16V56a16 16 0 0 0-16-16m0 64H56V56h48zm0 32H56a16 16 0 0 0-16 16v48a16 16 0 0 0 16 16h48a16 16 0 0 0 16-16v-48a16 16 0 0 0-16-16m0 64H56v-48h48zm96-160h-48a16 16 0 0 0-16 16v48a16 16 0 0 0 16 16h48a16 16 0 0 0 16-16V56a16 16 0 0 0-16-16m0 64h-48V56h48zm-64 72v-32a8 8 0 0 1 16 0v32a8 8 0 0 1-16 0m80-16a8 8 0 0 1-8 8h-24v40a8 8 0 0 1-8 8h-32a8 8 0 0 1 0-16h24v-56a8 8 0 0 1 16 0v8h24a8 8 0 0 1 8 8m0 32v16a8 8 0 0 1-16 0v-16a8 8 0 0 1 16 0" /></svg
+            >Ang QR scanner ng Google
+          </h2>
+          <p>
+            Binabasa ng G na ang mga QR gamit ang scanner na gawa ng Google, ang ML Kit. Sa phone mo
+            mismo ito nagbabasa. Puwede itong magpadala sa Google ng mga teknikal na detalye sa
+            ligtas na koneksyon: ang model at Android version ng phone mo, ang version ng app, isang
+            ID para sa installation na ito, gaano kabilis gumana ang scanner at kung ano ang
+            nagkamali. Ginagamit ito ng Google para suriin at pagandahin ang scanner, at sinasabi
+            nitong hindi nito ipinapasa sa iba. Hindi kasama rito ang mga gimik mo, mga pangalan,
+            halaga, litrato o ang laman ng QR.
+          </p>
+        </article>
+        <article>
+          <h2>
+            <svg viewBox="0 0 256 256" aria-hidden="true">
+              <path
+                d="M227.32 28.68a16 16 0 0 0-15.66-4.08h-.15L19.57 82.84a16 16 0 0 0-2.49 29.8L102 154l41.3 84.87a15.86 15.86 0 0 0 14.44 9.13q.69 0 1.38-.06a15.88 15.88 0 0 0 14-11.51l58.2-191.94v-.15a16 16 0 0 0-4-15.66m-69.49 203.17-.05.14v-.07l-40.06-82.3 48-48a8 8 0 0 0-11.31-11.31l-48 48-82.33-40.06h-.07.14L216 40Z" /></svg
+            >Kailan may lumalabas sa phone mo
+          </h2>
+          <p>
+            Bukod sa mga teknikal na ulat na iyon, kapag pinili mo lang: kapag nag-share ka ng recap
+            o backup gamit ang share ng phone mo, o kapag nag-email ka sa amin mula sa "May mungkahi
+            ka?" o "Mag-ulat ng bug" sa Mga setting. Ikaw ang bahala kung saan ito pupunta.
+            Nagsisimula ang ulat ng bug sa version ng app, model ng phone mo, Android version nito
+            at ang wikang pinili mo, para mahanap namin ang problema. Makikita mo ang lahat sa
+            sarili mong email app, at puwede mong burahin ang alinman dito bago ipadala.
+          </p>
+        </article>
+        <article>
+          <h2>
+            <svg viewBox="0 0 256 256" aria-hidden="true">
+              <path
+                d="M216 48h-40v-8a24 24 0 0 0-24-24h-48a24 24 0 0 0-24 24v8H40a8 8 0 0 0 0 16h8v144a16 16 0 0 0 16 16h128a16 16 0 0 0 16-16V64h8a8 8 0 0 0 0-16M96 40a8 8 0 0 1 8-8h48a8 8 0 0 1 8 8v8H96Zm96 168H64V64h128Zm-80-104v64a8 8 0 0 1-16 0v-64a8 8 0 0 1 16 0m48 0v64a8 8 0 0 1-16 0v-64a8 8 0 0 1 16 0" /></svg
+            >Pagtago at pagbura
+          </h2>
+          <p>
+            Nasa phone mo ang data mo hanggang burahin mo ito. Mabubura ang lahat kapag in-uninstall
+            ang app. Mag-export muna ng backup kung gusto mo itong maibalik. Wala kaming kopya ng
+            laman ng app. Kung mag-email ka sa amin, itatago namin ang email para makatulong;
+            sabihan mo kami at buburahin namin ito.
+          </p>
+        </article>
+        <article>
+          <h2>
+            <svg viewBox="0 0 256 256" aria-hidden="true">
+              <path
+                d="M224 48H32a8 8 0 0 0-8 8v136a16 16 0 0 0 16 16h176a16 16 0 0 0 16-16V56a8 8 0 0 0-8-8m-20.57 16L128 133.15 52.57 64ZM216 192H40V74.19l82.59 75.71a8 8 0 0 0 10.82 0L216 74.19z" /></svg
+            >Sino ang gumawa ng G na
+          </h2>
+          <p>
+            Gawa ng Daizo Studio ang G na?, sa Pilipinas. May tanong tungkol sa privacy mo?
+            Mag-email sa <a href="mailto:mayohafiz469@gmail.com">mayohafiz469@gmail.com</a>.
+          </p>
+        </article>
       </section>
     </main>
+    <footer class="wrap">
+      <p class="muted" lang="en">Made by Daizo Studio</p>
+      <p class="muted" lang="fil">Gawa ng Daizo Studio</p>
+      <svg class="daizo" viewBox="20 20 942 200" role="img" aria-label="Daizo">
+        <path
+          fill-rule="evenodd"
+          d="M20 20h80a100 100 0 0 1 0 200h-80zM318 20L422 220L214 220zM446 20L514 20L514 220L446 220zM544 20L732 20L732 80L644 160L732 160L732 220L544 220L544 160L632 80L544 80zM762 20L962 20L962 220L762 220zM830 88L894 88L894 152L830 152z" />
+      </svg>
+    </footer>
   </body>
 </html>
